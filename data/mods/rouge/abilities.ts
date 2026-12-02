@@ -723,6 +723,52 @@ export const Abilities: import('../../../sim/dex-abilities').ModdedAbilityDataTa
 		rating: 4,
 		num: 2,
 	},
+	toxicandboost: {
+		onBasePowerPriority: 19,
+		onBasePower(basePower, attacker, defender, move) {
+			if ((attacker.status === 'psn' || attacker.status === 'tox') && move.category === 'Physical') {
+				return this.chainModify(2);
+			}
+		},
+		onResidualOrder: -28,
+		onResidualSubOrder: -2,
+		onResidual(pokemon) {
+			pokemon.trySetStatus('tox', pokemon);
+		},
+		flags: {},
+		name: "Toxic And Boost",
+		rating: 3,
+		num: 137,
+	},
+	vipershedskin: {
+		onResidualOrder: 5,
+		onResidualSubOrder: 3,
+		onResidual(pokemon) {
+			if (pokemon.hp && pokemon.status) {
+				this.debug('Viper Shed Skin');
+				this.add('-activate', pokemon, 'ability: Viper Shed Skin');
+				pokemon.cureStatus();
+			}
+		},
+		onModifyAtkPriority: 5,
+		onModifyAtk(atk, attacker, defender, move) {
+			if (move.type === 'Dark') {
+				this.debug('Viper Shed Skin boost');
+				return this.chainModify(1.5);
+			}
+		},
+		onModifySpAPriority: 5,
+		onModifySpA(atk, attacker, defender, move) {
+			if (move.type === 'Dark') {
+				this.debug('Viper Shed Skin boost');
+				return this.chainModify(1.5);
+			}
+		},
+		flags: {},
+		name: "Viper Shed Skin",
+		rating: 3,
+		num: 61,
+	},
 	//-------------player abilites
 	bomber: {
 		name: 'Bomber',
@@ -1231,7 +1277,7 @@ export const Abilities: import('../../../sim/dex-abilities').ModdedAbilityDataTa
 			if (!target || target.fainted) return;
 			const bestStat = target.getBestStat(true, true);
 			this.heal(0.25 * target.baseMaxhp, target);
-			this.boost(bestStat, target);
+			this.boost({ [bestStat]: 1 }, target);
 		},
 		flags: {},
 		name: "Warfeed",

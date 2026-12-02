@@ -26,7 +26,7 @@ export const RewardPool = {
 		'Get Enamorus-Therian', 'Get Landorus','Get Landorus-Therian','Get Floette', 'Get Sableye','Get Dondozo',
 		'Get Floette-Eternal', 'Get Chandelure', 'Get Hawlucha', 'Get Chimecho', 'Get Eelektross', 'Get Venipede',
 		'Get Staraptor', 'Get Spectrier', 'Get Honedge', 'Get Jigglypuff', 'Get Sneasel-Hisui', 'Get Farfetch’d',
-		'Get Sirfetch’d', 'Get Toxtricity',
+		'Get Sirfetch’d', 'Get Toxtricity', 'Get Zangoose', 'Get Seviper',
 	],
 	"pokemonroom2": [],
 	'commonroom': [
@@ -262,7 +262,8 @@ export const WeightPool = {
 		'Get Farfetch’d':10,
 		'Get Sirfetch’d':10,
 		'Get Toxtricity':10,
-
+		'Get Zangoose':10,
+		'Get Seviper':10,
 	},
 	"commonroomweight": {
 		'Evo All': 5,

@@ -779,6 +779,14 @@ export const RougeDesc = {
 		name: 'Jigglypuff',
 		desc: '特性为无防守',
 	},
+	getzangoose: {
+		name: 'Zangoose',
+		desc: '特性自带毒株效果，且中毒激升效果提高至2倍（跟冠军同步）',
+	},
+	getseviper: {
+		name: 'Seviper',
+		desc: '特性是100%触发的蜕皮加恶系技能威力*1.5',
+	},
 	/* --------- pokemon ------*/
 	addlife: {
 		name: 'addlife',
