@@ -4650,7 +4650,7 @@ export const PokemonPool = {
 		'level': 10,
 	},
 	"Zangoose": {
-		"name": '',
+		"name": 'Zangoose',
 		"species": "",
 		"item": ['Aguav Berry', 'Assault Vest', 'Choice Scarf',  'Choice Band', 'Expert Belt', 'Figy Berry', 'Focus Sash', 'Iapapa Berry', 'Leftovers', 'Life Orb', 'Mago Berry', 'Rocky Helmet', 'Wiki Berry', 'Sitrus Berry'],
 		"ability": ['Toxic And Boost'],
@@ -4662,7 +4662,7 @@ export const PokemonPool = {
 		'level': 10,
 	},
 	"Seviper": {
-		"name": '',
+		"name": 'Seviper',
 		"species": "",
 		"item": ['Aguav Berry', 'Assault Vest', 'Choice Scarf',  'Choice Band', 'Expert Belt', 'Figy Berry', 'Focus Sash', 'Iapapa Berry', 'Leftovers', 'Life Orb', 'Mago Berry', 'Rocky Helmet', 'Wiki Berry', 'Sitrus Berry'],
 		"ability": ['Viper Shed Skin'],
